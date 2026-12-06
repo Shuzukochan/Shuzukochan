@@ -1,90 +1,91 @@
 <h1 align="center">Hi there, I'm Nguyen Ba Uy 👋</h1>
 
 <p align="center">
-  Passionate about embedded systems, IoT, and open-source projects 🚀<br>
+  Mechatronics · Embedded systems · IoT · PCB design<br>
   Always learning, always building 🔧
+</p>
+
+<p align="center">
+  <a href="mailto:shuzukochan@gmail.com"><img src="https://img.shields.io/badge/Email-shuzukochan%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/nguyen-ba-uy-679b3b247/"><img src="https://img.shields.io/badge/LinkedIn-Nguyen%20Ba%20Uy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Shuzukochan/My-CV-Website"><img src="https://img.shields.io/badge/CV-Website-2ea44f?style=flat&logo=googlechrome&logoColor=white" alt="CV"></a>
 </p>
 
 ---
 
 ### 🧠 About Me
 
-- 🔭 I’m currently working on projects involving **ESP32**, **LoRaWAN**, and **IoT**
-- 🌱 Learning more about **embedded programming**, **Linux systems**, and **robotics**
-- 🛠 Mainly using **C/C++**, **Python**, and **Arduino**
-- 💬 Ask me about anything related to microcontrollers or hardware integrations
+- 🎓 Mechatronics Engineering Technology — **HCMC University of Technology and Education (HCMUTE)**
+- 🔭 Building projects with **ESP32**, **LoRaWAN** and **IoT** — from schematic and PCB to firmware, apps and dashboards
+- 🛠 Designing PCBs in **KiCad**, writing firmware in **C/C++**, apps in **Kotlin** and web back-ends in **Node.js**
+- 💬 Ask me about microcontrollers, LoRaWAN or hardware integration
 - ⚡ Fun fact: I enjoy turning real-world problems into automated solutions!
 
 ---
 
-### 🎓 Graduation Project – Đồ Án Tốt Nghiệp
+### 🎓 Graduation Project — Smart Building Management (IoT · LoRaWAN)
 
-Here are some highlighted repositories from my graduation project, focusing on IoT, building management, and system integration:
+Electricity and water meters in each room report over **LoRaWAN** to a self-hosted **ChirpStack** server, data is stored in **Firebase**, managers use a web dashboard and residents use an Android app to track usage and pay bills.
 
-| Repository                        | Description                                                                   | Link |
-|------------------------------------|-------------------------------------------------------------------------------|------|
-| **ChirpStack Docker**              | LoRaWAN server stack with Docker for scalable IoT applications.               | [View Repo](https://github.com/Shuzukochan/chirpstack-docker) |
-| **Building Management Web**        | Web dashboard for real-time building management and monitoring.                | [View Repo](https://github.com/Shuzukochan/Building-Management-Web) |
-| **Building Management App**        | Mobile app (Android) for controlling and visualizing building IoT data.        | [View Repo](https://github.com/Shuzukochan/Building-Management-App) |
-| **ChirpStack Firebase Integration**| Firebase Functions for HTTP integration from ChirpStack to Firebase Realtime Database. | [View Repo](https://github.com/Shuzukochan/chirpstack-firebase-integration) |
-| **SX1302 HAL**                     | SX1302 LoRaWAN packet forwarder hardware abstraction layer and configuration.  | [View Repo](https://github.com/Shuzukochan/sx1302_hal) |
+| Repository | Description |
+|---|---|
+| [**Building-Management-Web**](https://github.com/Shuzukochan/Building-Management-Web) | Manager dashboard — rooms, live meters, payments, sensor calibration, notifications (Node.js · Express · Firebase) |
+| [**Building-Management-App**](https://github.com/Shuzukochan/Building-Management-App) | Resident Android app — usage charts, PayOS bill payment, push notifications (Kotlin · Jetpack Compose) |
+| [**chirpstack-firebase-integration**](https://github.com/Shuzukochan/chirpstack-firebase-integration) | Firebase Functions receiving ChirpStack HTTP integration into Realtime Database |
+| [**chirpstack-docker**](https://github.com/Shuzukochan/chirpstack-docker) | ChirpStack LoRaWAN network server with Docker Compose *(fork)* |
+| [**sx1302_hal**](https://github.com/Shuzukochan/sx1302_hal) | SX1302 / SX1303 gateway HAL and packet forwarder *(fork)* |
 
-<p align="center">
-  <a href="https://github.com/Shuzukochan/chirpstack-docker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shuzukochan&repo=chirpstack-docker&theme=radical" />
-  </a>
-  <a href="https://github.com/Shuzukochan/Building-Management-Web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shuzukochan&repo=Building-Management-Web&theme=radical" />
-  </a>
-  <a href="https://github.com/Shuzukochan/Building-Management-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shuzukochan&repo=Building-Management-App&theme=radical" />
-  </a>
-  <a href="https://github.com/Shuzukochan/chirpstack-firebase-integration">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shuzukochan&repo=chirpstack-firebase-integration&theme=radical" />
-  </a>
-  <a href="https://github.com/Shuzukochan/sx1302_hal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shuzukochan&repo=sx1302_hal&theme=radical" />
-  </a>
-</p>
+---
+
+### 🔌 Hardware & PCB
+
+| Repository | Description |
+|---|---|
+| [**S3-CoinBridge**](https://github.com/Shuzukochan/S3-CoinBridge) | ESP32-S3 carrier board for the JY-133A coin acceptor — opto-isolated pulse input, 12 V supply |
+| [**ESP32-2-Relay**](https://github.com/Shuzukochan/ESP32-2-Relay) | 2-channel relay board with ESP32-WROOM-32, USB-C auto-programming, opto-isolated drivers |
+| [**Avitech-Led**](https://github.com/Shuzukochan/Avitech-Led) | Compact 50 × 7.6 mm LED bar with two 2835 LEDs |
+
+### 👁️ Computer Vision
+
+| Repository | Description |
+|---|---|
+| [**VN-ID-Card-Detector**](https://github.com/Shuzukochan/VN-ID-Card-Detector-Using-EmguCV-and-YoloV8) | Detects Vietnamese ID cards and reads every field with YOLOv8 + Tesseract OCR (C# · EmguCV) |
 
 ---
 
 ### 🚀 Tech Stack
 
-#### Languages
+**Languages**<br>
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-#### Frameworks / Tools
+**Embedded & Hardware**<br>
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-FFA500?style=flat&logo=platformio&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VSCode-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat&logo=platformio&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
+![LoRaWAN](https://img.shields.io/badge/LoRaWAN-ChirpStack-0091EA?style=flat)
+![RAKwireless](https://img.shields.io/badge/RAKwireless-1E88E5?style=flat)
+![Orange Pi](https://img.shields.io/badge/Orange%20Pi-FF6F00?style=flat)
+
+**Apps, Web & Cloud**<br>
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+**Tools**<br>
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-#### Boards / Hardware
-![ESP32](https://img.shields.io/badge/ESP32-black?style=flat&logo=espressif&logoColor=white)
-![RAKwireless](https://img.shields.io/badge/RAKwireless-blue?style=flat&logoColor=white)
-![Orange Pi](https://img.shields.io/badge/Orange%20Pi-orange?style=flat)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shuzukochan&show_icons=true&theme=radical" width="450">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shuzukochan&layout=compact&theme=radical" width="350">
-</p>
-
----
-
-### 📫 Connect with Me
-
-[![Email](https://img.shields.io/badge/Email-shuzukochan%40gmail.com-red?style=flat&logo=gmail)](mailto:shuzukochan@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin)](https://linkedin.com)
-[![Facebook](https://img.shields.io/badge/Facebook-Page-1877F2?style=flat&logo=facebook&logoColor=white)](https://facebook.com)
-
----
-
-⭐️ Thank you for visiting my profile!
+<p align="center">⭐️ Thank you for visiting my profile!</p>
