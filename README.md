@@ -16,10 +16,18 @@
 ### 🧠 About Me
 
 - 🎓 Mechatronics Engineering Technology — **HCMC University of Technology and Education (HCMUTE)**
-- 🔭 Building projects with **ESP32**, **LoRaWAN** and **IoT** — from schematic and PCB to firmware, apps and dashboards
+- 🔭 Building projects with **ESP32**, **LoRaWAN**, **Home Assistant** and **IoT** — from schematic and PCB to firmware, apps and dashboards
 - 🛠 Designing PCBs in **KiCad**, writing firmware in **C/C++**, apps in **Kotlin** and web back-ends in **Node.js**
 - 💬 Ask me about microcontrollers, LoRaWAN or hardware integration
 - ⚡ Fun fact: I enjoy turning real-world problems into automated solutions!
+
+---
+
+### 🏠 Smart Home
+
+| Repository | Description |
+|---|---|
+| [**ShuzukoHome**](https://github.com/Shuzukochan/ShuzukoHome) | Android app for a Home Assistant smart home — live energy & electricity bill, health scale, lights, air fryer, PC control and push notifications (Kotlin · Jetpack Compose · Firebase · Python) |
 
 ---
 
@@ -41,9 +49,16 @@ Electricity and water meters in each room report over **LoRaWAN** to a self-host
 
 | Repository | Description |
 |---|---|
+| [**Booth-Core-S3**](https://github.com/Shuzukochan/Booth-Core-S3) | Photobooth controller on ESP32-S3 — DWIN display, lit buttons, four 12 V outputs, USB to the host Mac |
 | [**S3-CoinBridge**](https://github.com/Shuzukochan/S3-CoinBridge) | ESP32-S3 carrier board for the JY-133A coin acceptor — opto-isolated pulse input, 12 V supply |
 | [**ESP32-2-Relay**](https://github.com/Shuzukochan/ESP32-2-Relay) | 2-channel relay board with ESP32-WROOM-32, USB-C auto-programming, opto-isolated drivers |
 | [**Avitech-Led**](https://github.com/Shuzukochan/Avitech-Led) | Compact 50 × 7.6 mm LED bar with two 2835 LEDs |
+
+### 🐧 Embedded Linux
+
+| Repository | Description |
+|---|---|
+| [**DS1307-Driver-For-Raspberry-Pi-4**](https://github.com/Shuzukochan/DS1307-Driver-For-Raspberry-Pi-4) | Linux kernel driver and C library for the DS1307 real-time clock on Raspberry Pi 4 |
 
 ### 👁️ Computer Vision
 
@@ -71,6 +86,7 @@ Electricity and water meters in each room report over **LoRaWAN** to a self-host
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
 ![LoRaWAN](https://img.shields.io/badge/LoRaWAN-ChirpStack-0091EA?style=flat)
 ![RAKwireless](https://img.shields.io/badge/RAKwireless-1E88E5?style=flat)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ![Orange Pi](https://img.shields.io/badge/Orange%20Pi-FF6F00?style=flat)
 
 **Apps, Web & Cloud**<br>
@@ -78,6 +94,7 @@ Electricity and water meters in each room report over **LoRaWAN** to a self-host
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat&logo=homeassistant&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 **Tools**<br>
