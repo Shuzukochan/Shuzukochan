@@ -8,7 +8,7 @@
 <p align="center">
   <a href="mailto:shuzukochan@gmail.com"><img src="https://img.shields.io/badge/Email-shuzukochan%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/nguyen-ba-uy-679b3b247/"><img src="https://img.shields.io/badge/LinkedIn-Nguyen%20Ba%20Uy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Shuzukochan/My-CV-Website"><img src="https://img.shields.io/badge/CV-Website-2ea44f?style=flat&logo=googlechrome&logoColor=white" alt="CV"></a>
+  <a href="https://shuzukochan.github.io/My-CV-Website/"><img src="https://img.shields.io/badge/CV-Website-2ea44f?style=flat&logo=googlechrome&logoColor=white" alt="CV"></a>
 </p>
 
 ---
