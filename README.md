@@ -64,16 +64,14 @@ Electricity and water meters in each room report over **LoRaWAN** to a self-host
 ### 👁️ Computer Vision
 
 | Repository | Description |
-|
+|---|---|
+| [**VN-ID-Card-Detector**](https://github.com/Shuzukochan/VN-ID-Card-Detector-Using-EmguCV-and-YoloV8) | Detects Vietnamese ID cards and reads every field with YOLOv8 + Tesseract OCR (C# · EmguCV) |
 
 ### 🤖 Other
 
 | Repository | Description |
 |---|---|
 | [**Phuong-Trang-Bot**](https://github.com/Shuzukochan/Phuong-Trang-Bot) | Discord music bot with slash commands, now-playing controls, audio filters and synced lyrics (discord.js · Lavalink) |
-
----|---|
-| [**VN-ID-Card-Detector**](https://github.com/Shuzukochan/VN-ID-Card-Detector-Using-EmguCV-and-YoloV8) | Detects Vietnamese ID cards and reads every field with YOLOv8 + Tesseract OCR (C# · EmguCV) |
 
 ---
 
